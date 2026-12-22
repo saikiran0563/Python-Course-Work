@@ -84,4 +84,4 @@ GitHub Actions compiles the Python source files to detect syntax errors. This is
 **Sai Kiran Buska**
 
 - GitHub: https://github.com/saikiran0563
-- LinkedIn: https://www.linkedin.com/in/sai-kiran-buska-127866403
+- LinkedIn: https://www.linkedin.com/in/sai-kiran-buska/
